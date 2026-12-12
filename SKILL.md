@@ -17,6 +17,10 @@ Tune a phone the user owns, over ADB, without root. Phase 1 only reads. Do not c
 
 UI driving belongs to `mobile-device-automation`. Emulator-only work belongs to `android-emulator`. This skill is the diagnostic and the approved tune-up.
 
+## When to Use
+
+Use when the user asks to diagnose, speed up, or tune an Android phone they own, over ADB, without root. Do not use it to tap through an app (`mobile-device-automation`) or to drive an emulator (`android-emulator`).
+
 ## Hard rules
 
 - No root. If a file is missing or permission-denied, say so. Do not invent the metric.
